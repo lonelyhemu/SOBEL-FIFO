@@ -1,0 +1,4 @@
+E06 SD=3 COMPLETE
+================================================
+testbench.sv:256: $finish called at 161285000 (1ps)
+Finding VCD file...

@@ -1,0 +1,13 @@
+CASE 0 | 32x24 | FIFO 16 | stall 1 | out 660/660 | mism 0 | first 70 | frame 1059 | maxfifo 16 | TLAST OK
+tb.sv:93: $finish called at 1150135000 (1ps)
+CASE 1 | 32x24 | FIFO 2 | stall 1 | out 660/660 | mism 0 | first 70 | frame 1095 | maxfifo 2 | TLAST OK
+CASE 2 | 64x48 | FIFO 16 | stall 1 | out 2852/2852 | mism 0 | first 137 | frame 4432 | maxfifo 16 | TLAST OK
+CASE 3 | 64x48 | FIFO 2 | stall 1 | out 2852/2852 | mism 0 | first 137 | frame 4502 | maxfifo 2 | TLAST OK
+CASE 4 | 128x96 | FIFO 16 | stall 1 | out 11844/11844 | mism 0 | first 262 | frame 18090 | maxfifo 16 | TLAST OK
+CASE 5 | 128x96 | FIFO 2 | stall 1 | out 11844/11844 | mism 0 | first 262 | frame 18270 | maxfifo 2 | TLAST OK
+CASE 6 | 320x240 | FIFO 16 | stall 1 | out 75684/75684 | mism 0 | first 649 | frame 114607 | maxfifo 16 | TLAST OK
+CASE 7 | 320x240 | FIFO 2 | stall 1 | out 75684/75684 | mism 0 | first 649 | frame 115001 | maxfifo 2 | TLAST OK
+CASE 8 | 32x24 | FIFO 16 | stall 0 | out 660/660 | mism 0 | first 70 | frame 770 | maxfifo 2 | TLAST OK
+CASE 9 | 64x48 | FIFO 16 | stall 0 | out 2852/2852 | mism 0 | first 134 | frame 3074 | maxfifo 2 | TLAST OK
+CASE 10 | 128x96 | FIFO 16 | stall 0 | out 11844/11844 | mism 0 | first 262 | frame 12290 | maxfifo 2 | TLAST OK
+CASE 11 | 320x240 | FIFO 16 | stall 0 | out 75684/75684 | mism 0 | first 646 | frame 76802 | maxfifo 2 | TLAST OK

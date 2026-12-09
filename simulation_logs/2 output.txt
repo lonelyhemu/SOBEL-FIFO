@@ -1,0 +1,28 @@
+[2026-11-29 07:37:48 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+testbench.sv:18: warning: Constant bit select [-1] is before vector hist[63:0].
+testbench.sv:18:        : Replacing select with a constant 1'bx.
+testbench.sv:18: warning: Constant bit select [-1] is before vector hist[63:0].
+testbench.sv:18:        : Replacing select with a constant 1'bx.
+testbench.sv:18: warning: Constant bit select [-1] is before vector hist[63:0].
+testbench.sv:18:        : Replacing select with a constant 1'bx.
+XOFF experiment: N=4000 beats, sink rate 1/2, FIFO depth D=32
+A: D=32 L=0 TH=33 | dropped=2032 | max occupancy=32 | sink bubbles=0 | cycles=4063
+A: D=32 L=2 TH=31 | dropped=1 | max occupancy=32 | sink bubbles=0 | cycles=8125
+A: D=32 L=4 TH=29 | dropped=1 | max occupancy=32 | sink bubbles=0 | cycles=8125
+A: D=32 L=8 TH=25 | dropped=1 | max occupancy=32 | sink bubbles=0 | cycles=8125
+A: D=32 L=0 TH=31 | dropped=0 | max occupancy=31 | sink bubbles=0 | cycles=8127
+A: D=32 L=0 TH=32 | dropped=0 | max occupancy=32 | sink bubbles=0 | cycles=8127
+A: D=32 L=2 TH=29 | dropped=0 | max occupancy=31 | sink bubbles=0 | cycles=8127
+A: D=32 L=2 TH=30 | dropped=0 | max occupancy=32 | sink bubbles=0 | cycles=8127
+A: D=32 L=4 TH=27 | dropped=0 | max occupancy=31 | sink bubbles=0 | cycles=8127
+A: D=32 L=4 TH=28 | dropped=0 | max occupancy=32 | sink bubbles=0 | cycles=8127
+A: D=32 L=8 TH=23 | dropped=0 | max occupancy=31 | sink bubbles=0 | cycles=8127
+A: D=32 L=8 TH=24 | dropped=0 | max occupancy=32 | sink bubbles=0 | cycles=8127
+B: D=32 L=8 TH=6 | dropped=0 | max occupancy=14 | sink bubbles=0 | cycles=8127
+B: D=32 L=8 TH=8 | dropped=0 | max occupancy=16 | sink bubbles=0 | cycles=8127
+B: D=32 L=8 TH=12 | dropped=0 | max occupancy=20 | sink bubbles=0 | cycles=8127
+B: D=32 L=8 TH=16 | dropped=0 | max occupancy=24 | sink bubbles=0 | cycles=8127
+B: D=32 L=8 TH=4 | dropped=0 | max occupancy=12 | sink bubbles=266 | cycles=8659
+B: D=32 L=8 TH=2 | dropped=0 | max occupancy=10 | sink bubbles=1089 | cycles=10305
+testbench.sv:86: $finish called at 103155000 (1ps)
+Done

@@ -1,0 +1,51 @@
+[2026-11-28 07:33:01 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+================================================
+E04: READY/VALID XOFF HANDSHAKE EXPERIMENT
+Input beats = 4000 | Sink rate = 1/2
+FIFO depths = 16, 32, 64
+Feedback latency = 0, 2, 4, 8
+Thresholds = D-L-1, D-L, D-L+1
+Total configurations = 36
+================================================
+E04 | D=16 L=0 TH=15 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=0 TH=16 | accepted=4000 received=4000 | max_occ=16 | source_stalls=4031 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=0 TH=17 | accepted=4000 received=4000 | max_occ=16 | source_stalls=4031 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=2 TH=13 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=2 TH=14 | accepted=4000 received=4000 | max_occ=16 | source_stalls=48 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=2 TH=15 | accepted=4000 received=4000 | max_occ=16 | source_stalls=617 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=4 TH=11 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=4 TH=12 | accepted=4000 received=4000 | max_occ=16 | source_stalls=48 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=4 TH=13 | accepted=4000 received=4000 | max_occ=16 | source_stalls=48 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=8 TH=7 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=8 TH=8 | accepted=4000 received=4000 | max_occ=16 | source_stalls=48 | sink_bubbles=0 | cycles=8063
+E04 | D=16 L=8 TH=9 | accepted=4000 received=4000 | max_occ=16 | source_stalls=48 | sink_bubbles=0 | cycles=8063
+E04 | D=32 L=0 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=0 TH=32 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4063 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=0 TH=33 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4063 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=2 TH=29 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=2 TH=30 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=2 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=662 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=4 TH=27 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=4 TH=28 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=4 TH=29 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=8 TH=23 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=8 TH=24 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E04 | D=32 L=8 TH=25 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E04 | D=64 L=0 TH=63 | accepted=4000 received=4000 | max_occ=64 | source_stalls=0 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=0 TH=64 | accepted=4000 received=4000 | max_occ=64 | source_stalls=4127 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=0 TH=65 | accepted=4000 received=4000 | max_occ=64 | source_stalls=4127 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=2 TH=61 | accepted=4000 received=4000 | max_occ=64 | source_stalls=0 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=2 TH=62 | accepted=4000 received=4000 | max_occ=64 | source_stalls=192 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=2 TH=63 | accepted=4000 received=4000 | max_occ=64 | source_stalls=754 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=4 TH=59 | accepted=4000 received=4000 | max_occ=64 | source_stalls=0 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=4 TH=60 | accepted=4000 received=4000 | max_occ=64 | source_stalls=192 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=4 TH=61 | accepted=4000 received=4000 | max_occ=64 | source_stalls=192 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=8 TH=55 | accepted=4000 received=4000 | max_occ=64 | source_stalls=0 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=8 TH=56 | accepted=4000 received=4000 | max_occ=64 | source_stalls=192 | sink_bubbles=0 | cycles=8255
+E04 | D=64 L=8 TH=57 | accepted=4000 received=4000 | max_occ=64 | source_stalls=192 | sink_bubbles=0 | cycles=8255
+================================================
+E04 COMPLETE: ALL 36 CONFIGURATIONS FINISHED
+================================================
+testbench.sv:266: $finish called at 82605000 (1ps)
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?

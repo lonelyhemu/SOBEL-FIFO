@@ -1,0 +1,52 @@
+[2026-11-28 07:29:08 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+================================================
+E03: GENERALIZED XOFF EXPERIMENT
+Input beats = 4000 | Sink rate = 1/2
+FIFO depths = 16, 32, 64
+Feedback latency = 0, 2, 4, 8
+Thresholds = D-L-1, D-L, D-L+1
+Total configurations = 36
+================================================
+E03 | D=16 L=0 TH=17 | drops=2016 | max_occ=16 | bubbles=0 | cycles=4031
+E03 | D=32 L=0 TH=33 | drops=2032 | max_occ=32 | bubbles=0 | cycles=4063
+E03 | D=64 L=0 TH=65 | drops=2064 | max_occ=64 | bubbles=0 | cycles=4127
+E03 | D=16 L=2 TH=15 | drops=1 | max_occ=16 | bubbles=0 | cycles=8061
+E03 | D=16 L=4 TH=13 | drops=1 | max_occ=16 | bubbles=0 | cycles=8061
+E03 | D=16 L=8 TH=9 | drops=1 | max_occ=16 | bubbles=0 | cycles=8061
+E03 | D=16 L=0 TH=15 | drops=0 | max_occ=15 | bubbles=0 | cycles=8063
+E03 | D=16 L=0 TH=16 | drops=0 | max_occ=16 | bubbles=0 | cycles=8063
+E03 | D=16 L=2 TH=13 | drops=0 | max_occ=15 | bubbles=0 | cycles=8063
+E03 | D=16 L=2 TH=14 | drops=0 | max_occ=16 | bubbles=0 | cycles=8063
+E03 | D=16 L=4 TH=11 | drops=0 | max_occ=15 | bubbles=0 | cycles=8063
+E03 | D=16 L=4 TH=12 | drops=0 | max_occ=16 | bubbles=0 | cycles=8063
+E03 | D=16 L=8 TH=7 | drops=0 | max_occ=15 | bubbles=0 | cycles=8063
+E03 | D=16 L=8 TH=8 | drops=0 | max_occ=16 | bubbles=0 | cycles=8063
+E03 | D=32 L=2 TH=31 | drops=1 | max_occ=32 | bubbles=0 | cycles=8125
+E03 | D=32 L=4 TH=29 | drops=1 | max_occ=32 | bubbles=0 | cycles=8125
+E03 | D=32 L=8 TH=25 | drops=1 | max_occ=32 | bubbles=0 | cycles=8125
+E03 | D=32 L=0 TH=31 | drops=0 | max_occ=31 | bubbles=0 | cycles=8127
+E03 | D=32 L=0 TH=32 | drops=0 | max_occ=32 | bubbles=0 | cycles=8127
+E03 | D=32 L=2 TH=29 | drops=0 | max_occ=31 | bubbles=0 | cycles=8127
+E03 | D=32 L=2 TH=30 | drops=0 | max_occ=32 | bubbles=0 | cycles=8127
+E03 | D=32 L=4 TH=27 | drops=0 | max_occ=31 | bubbles=0 | cycles=8127
+E03 | D=32 L=4 TH=28 | drops=0 | max_occ=32 | bubbles=0 | cycles=8127
+E03 | D=32 L=8 TH=23 | drops=0 | max_occ=31 | bubbles=0 | cycles=8127
+E03 | D=32 L=8 TH=24 | drops=0 | max_occ=32 | bubbles=0 | cycles=8127
+E03 | D=64 L=2 TH=63 | drops=1 | max_occ=64 | bubbles=0 | cycles=8253
+E03 | D=64 L=4 TH=61 | drops=1 | max_occ=64 | bubbles=0 | cycles=8253
+E03 | D=64 L=8 TH=57 | drops=1 | max_occ=64 | bubbles=0 | cycles=8253
+================================================
+E03 COMPLETE: ALL 36 CONFIGURATIONS FINISHED
+================================================
+E03 | D=64 L=0 TH=63 | drops=0 | max_occ=63 | bubbles=0 | cycles=8255
+E03 | D=64 L=0 TH=64 | drops=0 | max_occ=64 | bubbles=0 | cycles=8255
+E03 | D=64 L=2 TH=61 | drops=0 | max_occ=63 | bubbles=0 | cycles=8255
+E03 | D=64 L=2 TH=62 | drops=0 | max_occ=64 | bubbles=0 | cycles=8255
+E03 | D=64 L=4 TH=59 | drops=0 | max_occ=63 | bubbles=0 | cycles=8255
+E03 | D=64 L=4 TH=60 | drops=0 | max_occ=64 | bubbles=0 | cycles=8255
+E03 | D=64 L=8 TH=55 | drops=0 | max_occ=63 | bubbles=0 | cycles=8255
+E03 | D=64 L=8 TH=56 | drops=0 | max_occ=64 | bubbles=0 | cycles=8255
+testbench.sv:183: $finish called at 82655000 (1ps)
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?
+Done

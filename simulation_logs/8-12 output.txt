@@ -1,0 +1,20 @@
+[2026-11-29 07:56:17 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile dump.vcd opened for output.
+==============================================
+E08 E12 IMAGE-DIMENSION SCALABILITY TEST
+Configurations: 4 image sizes x 2 FIFO depths
+Backpressure: deterministic irregular pattern
+==============================================
+E08 case 0 | image 32x24 | FIFO 16 | output 660/660 | mismatches 0 | first-out 70 cyc | frame 1059 cyc | max FIFO 16 | TLAST OK
+E08 case 1 | image 32x24 | FIFO 2 | output 660/660 | mismatches 0 | first-out 70 cyc | frame 1095 cyc | max FIFO 2 | TLAST OK
+E08 case 2 | image 64x48 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E08 case 3 | image 64x48 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E08 case 4 | image 128x96 | FIFO 16 | output 11844/11844 | mismatches 0 | first-out 262 cyc | frame 18090 cyc | max FIFO 16 | TLAST OK
+E08 case 5 | image 128x96 | FIFO 2 | output 11844/11844 | mismatches 0 | first-out 262 cyc | frame 18270 cyc | max FIFO 2 | TLAST OK
+E08 case 6 | image 320x240 | FIFO 16 | output 75684/75684 | mismatches 0 | first-out 649 cyc | frame 114607 cyc | max FIFO 16 | TLAST OK
+==============================================
+E08 ALL EIGHT CONFIGURATIONS COMPLETED
+==============================================
+E08 case 7 | image 320x240 | FIFO 2 | output 75684/75684 | mismatches 0 | first-out 649 cyc | frame 115001 cyc | max FIFO 2 | TLAST OK
+testbench.sv:269: $finish called at 1150135000 (1ps)
+Done

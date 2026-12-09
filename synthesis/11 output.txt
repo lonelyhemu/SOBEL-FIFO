@@ -1,0 +1,113 @@
+
+3. Printing statistics.
+
+=== $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3 ===
+
+   Number of wires:               2149
+   Number of wire bits:           3204
+   Number of public wires:         156
+   Number of public wire bits:    1206
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3138
+     $_ANDNOT_                     397
+     $_AND_                         16
+     $_DFFE_PP_                   1024
+     $_MUX_                       1032
+     $_NAND_                        67
+     $_NOR_                         38
+     $_NOT_                         33
+     $_ORNOT_                       25
+     $_OR_                         183
+     $_SDFFE_PN0P_                  90
+     $_SDFF_PN0_                     6
+     $_XNOR_                        96
+     $_XOR_                        131
+
+=== $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000 ===
+
+   Number of wires:                903
+   Number of wire bits:           1234
+   Number of public wires:          31
+   Number of public wire bits:     328
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1190
+     $_ANDNOT_                     246
+     $_AND_                          7
+     $_DFFE_PP_                    144
+     $_MUX_                        139
+     $_NAND_                        82
+     $_NOR_                         50
+     $_NOT_                         41
+     $_ORNOT_                       45
+     $_OR_                         148
+     $_SDFFE_PN0N_                  96
+     $_SDFF_PN0_                    36
+     $_XNOR_                        52
+     $_XOR_                        104
+
+=== axis_slave ===
+
+   Number of wires:                 25
+   Number of wire bits:             40
+   Number of public wires:          10
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 27
+     $_ANDNOT_                      13
+     $_DFF_P_                        2
+     $_NAND_                         2
+     $_NOT_                          3
+     $_ORNOT_                        3
+     $_OR_                           4
+
+=== top ===
+
+   Number of wires:                 20
+   Number of wire bits:            110
+   Number of public wires:          20
+   Number of public wire bits:     110
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $_AND_                          1
+     $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3      1
+     $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000      1
+     axis_slave                      1
+
+=== design hierarchy ===
+
+   top                               1
+     $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3      1
+     $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000      1
+     axis_slave                      1
+
+   Number of wires:               3097
+   Number of wire bits:           4588
+   Number of public wires:         217
+   Number of public wire bits:    1669
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4356
+     $_ANDNOT_                     656
+     $_AND_                         24
+     $_DFFE_PP_                   1168
+     $_DFF_P_                        2
+     $_MUX_                       1171
+     $_NAND_                       151
+     $_NOR_                         88
+     $_NOT_                         77
+     $_ORNOT_                       73
+     $_OR_                         335
+     $_SDFFE_PN0N_                  96
+     $_SDFFE_PN0P_                  90
+     $_SDFF_PN0_                    42
+     $_XNOR_                       148
+     $_XOR_                        235

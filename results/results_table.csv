@@ -1,0 +1,13 @@
+image,FIFO depth,sink,frame_cycles,cycles_per_input_pixel,first_output_cycles
+32×24,16,no stall,770,1.003,70
+32×24,16,irregular stall,1059,1.379,70
+32×24,2,irregular stall,1095,1.426,70
+64×48,16,no stall,3074,1.001,134
+64×48,16,irregular stall,4432,1.443,137
+64×48,2,irregular stall,4502,1.465,137
+128×96,16,no stall,12290,1.0,262
+128×96,16,irregular stall,18090,1.472,262
+128×96,2,irregular stall,18270,1.487,262
+320×240,16,no stall,76802,1.0,646
+320×240,16,irregular stall,114607,1.492,649
+320×240,2,irregular stall,115001,1.497,649

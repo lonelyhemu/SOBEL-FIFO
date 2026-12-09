@@ -1,0 +1,257 @@
+
+`timescale 1ns/1ps
+
+module e05_xoff_test #(
+    parameter integer D  = 32,
+    parameter integer L  = 0,
+    parameter integer TH = 1,
+    parameter integer N  = 4000,
+    parameter integer SD = 2
+)(
+    input wire clk,
+    input wire reset,
+    output wire done
+);
+
+    reg s_valid;
+    reg [31:0] s_data;
+
+    integer next_id;
+    integer accepted;
+    integer received;
+
+    reg [31:0] fifo_mem [0:D-1];
+    integer wr_ptr, rd_ptr, count;
+
+    integer max_occ;
+    integer source_stalls;
+    integer sink_bubbles;
+    integer cycle_count;
+
+    wire s_ready;
+    wire push;
+    wire pop;
+    wire sink_en;
+    wire almost_full;
+    wire pause;
+
+    assign s_ready = (count < D);
+    assign push = s_valid && s_ready;
+    assign pop = (count > 0) && sink_en;
+
+    assign sink_en = (cycle_count >= 4*D) &&
+                     ((cycle_count % SD) == 0);
+
+    assign almost_full = (count >= TH);
+
+    generate
+        if (L == 0) begin : GEN_ZERO
+            assign pause = almost_full;
+        end
+        else begin : GEN_DELAY
+            reg [L-1:0] hist;
+            integer k;
+
+            always @(posedge clk) begin
+                if (reset) begin
+                    hist <= {L{1'b0}};
+                end
+                else begin
+                    hist[0] <= almost_full;
+                    for (k = 1; k < L; k = k + 1)
+                        hist[k] <= hist[k-1];
+                end
+            end
+
+            assign pause = hist[L-1];
+        end
+    endgenerate
+
+    // Source holds VALID and DATA until accepted.
+    always @(posedge clk) begin
+        if (reset) begin
+            s_valid <= 0;
+            s_data <= 0;
+            next_id <= 0;
+            accepted <= 0;
+        end
+        else begin
+            if (s_valid && s_ready) begin
+                accepted <= accepted + 1;
+
+                if ((next_id < N) && !pause) begin
+                    s_valid <= 1;
+                    s_data <= next_id;
+                    next_id <= next_id + 1;
+                end
+                else begin
+                    s_valid <= 0;
+                end
+            end
+            else if (!s_valid) begin
+                if ((next_id < N) && !pause) begin
+                    s_valid <= 1;
+                    s_data <= next_id;
+                    next_id <= next_id + 1;
+                end
+            end
+        end
+    end
+
+    // FIFO and measurements
+    always @(posedge clk) begin
+        if (reset) begin
+            wr_ptr <= 0;
+            rd_ptr <= 0;
+            count <= 0;
+
+            received <= 0;
+            max_occ <= 0;
+            source_stalls <= 0;
+            sink_bubbles <= 0;
+            cycle_count <= 0;
+        end
+        else begin
+            cycle_count <= cycle_count + 1;
+
+            if (s_valid && !s_ready)
+                source_stalls <= source_stalls + 1;
+
+            if (sink_en && (count == 0) &&
+                ((received < N) || s_valid))
+                sink_bubbles <= sink_bubbles + 1;
+
+            if (push) begin
+                fifo_mem[wr_ptr] <= s_data;
+
+                if (wr_ptr == D-1)
+                    wr_ptr <= 0;
+                else
+                    wr_ptr <= wr_ptr + 1;
+            end
+
+            if (pop) begin
+                if (fifo_mem[rd_ptr] !== received) begin
+                    $display(
+                        "ERROR D=%0d L=%0d TH=%0d expected=%0d got=%0d",
+                        D, L, TH, received, fifo_mem[rd_ptr]
+                    );
+                    $fatal(1);
+                end
+
+                received <= received + 1;
+
+                if (rd_ptr == D-1)
+                    rd_ptr <= 0;
+                else
+                    rd_ptr <= rd_ptr + 1;
+            end
+
+            if (push && !pop) begin
+                count <= count + 1;
+
+                if ((count + 1) > max_occ)
+                    max_occ <= count + 1;
+            end
+            else if (pop && !push) begin
+                count <= count - 1;
+            end
+
+            if (cycle_count > 200000) begin
+                $display("TIMEOUT D=%0d L=%0d TH=%0d",
+                         D, L, TH);
+                $fatal(1);
+            end
+        end
+    end
+
+    assign done = (received == N) &&
+                  (count == 0) &&
+                  (s_valid == 0);
+
+    reg reported;
+
+    always @(posedge clk) begin
+        if (reset)
+            reported <= 0;
+        else if (done && !reported) begin
+            reported <= 1;
+
+            $display(
+                "E05 | L=%0d TH=%0d | accepted=%0d received=%0d | max_occ=%0d | source_stalls=%0d | sink_bubbles=%0d | cycles=%0d",
+                L, TH, accepted, received, max_occ,
+                source_stalls, sink_bubbles, cycle_count
+            );
+        end
+    end
+
+endmodule
+
+
+module testbench;
+
+    reg clk;
+    reg reset;
+
+    wire [127:0] done_vec;
+
+    genvar li, ti;
+
+    generate
+        for (li = 0; li < 4; li = li + 1) begin : LATENCIES
+            for (ti = 0; ti < 32; ti = ti + 1) begin : THRESHOLDS
+
+                localparam integer LL =
+                    (li == 0) ? 0 :
+                    (li == 1) ? 2 :
+                    (li == 2) ? 4 : 8;
+
+                localparam integer TT = ti + 1;
+                localparam integer IDX = li*32 + ti;
+
+                e05_xoff_test #(
+                    .D(32),
+                    .L(LL),
+                    .TH(TT),
+                    .N(4000),
+                    .SD(2)
+                ) experiment (
+                    .clk(clk),
+                    .reset(reset),
+                    .done(done_vec[IDX])
+                );
+
+            end
+        end
+    endgenerate
+
+    initial begin
+        clk = 0;
+        forever #5 clk = ~clk;
+    end
+
+    initial begin
+        reset = 1;
+
+        $display("================================================");
+        $display("E05: FULL XOFF THRESHOLD SWEEP");
+        $display("FIFO depth = 32");
+        $display("Input beats = 4000 | Sink rate = 1/2");
+        $display("Feedback latency = 0, 2, 4, 8");
+        $display("Threshold range = 1 to 32");
+        $display("Total configurations = 128");
+        $display("================================================");
+
+        repeat (5) @(posedge clk);
+        reset = 0;
+
+        wait (&done_vec);
+
+        #20;
+        $display("================================================");
+        $display("E05 COMPLETE: ALL 128 CONFIGURATIONS FINISHED");
+        $display("================================================");
+        $finish;
+    end
+
+endmodule

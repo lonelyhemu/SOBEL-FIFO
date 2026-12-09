@@ -1,0 +1,144 @@
+[2026-11-28 08:15:27 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+================================================
+E06: SINK RATE EXPERIMENT
+FIFO depth = 32
+Input beats = 4000
+Sink interval SD = 2
+Feedback latency = 0, 2, 4, 8
+Threshold range = 1 to 32
+Total configurations = 128
+================================================
+E05 | L=0 TH=2 | accepted=4000 received=4000 | max_occ=3 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=3 | accepted=4000 received=4000 | max_occ=4 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=4 | accepted=4000 received=4000 | max_occ=5 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=5 | accepted=4000 received=4000 | max_occ=6 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=6 | accepted=4000 received=4000 | max_occ=7 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=7 | accepted=4000 received=4000 | max_occ=8 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=8 | accepted=4000 received=4000 | max_occ=9 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=9 | accepted=4000 received=4000 | max_occ=10 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=10 | accepted=4000 received=4000 | max_occ=11 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=11 | accepted=4000 received=4000 | max_occ=12 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=12 | accepted=4000 received=4000 | max_occ=13 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=13 | accepted=4000 received=4000 | max_occ=14 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=14 | accepted=4000 received=4000 | max_occ=15 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=15 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=16 | accepted=4000 received=4000 | max_occ=17 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=17 | accepted=4000 received=4000 | max_occ=18 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=18 | accepted=4000 received=4000 | max_occ=19 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=19 | accepted=4000 received=4000 | max_occ=20 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=20 | accepted=4000 received=4000 | max_occ=21 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=21 | accepted=4000 received=4000 | max_occ=22 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=22 | accepted=4000 received=4000 | max_occ=23 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=23 | accepted=4000 received=4000 | max_occ=24 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=24 | accepted=4000 received=4000 | max_occ=25 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=25 | accepted=4000 received=4000 | max_occ=26 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=26 | accepted=4000 received=4000 | max_occ=27 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=27 | accepted=4000 received=4000 | max_occ=28 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=28 | accepted=4000 received=4000 | max_occ=29 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=29 | accepted=4000 received=4000 | max_occ=30 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=30 | accepted=4000 received=4000 | max_occ=31 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=0 TH=32 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4063 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=3 | accepted=4000 received=4000 | max_occ=6 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=4 | accepted=4000 received=4000 | max_occ=7 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=5 | accepted=4000 received=4000 | max_occ=8 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=6 | accepted=4000 received=4000 | max_occ=9 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=7 | accepted=4000 received=4000 | max_occ=10 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=8 | accepted=4000 received=4000 | max_occ=11 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=9 | accepted=4000 received=4000 | max_occ=12 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=10 | accepted=4000 received=4000 | max_occ=13 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=11 | accepted=4000 received=4000 | max_occ=14 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=12 | accepted=4000 received=4000 | max_occ=15 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=13 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=14 | accepted=4000 received=4000 | max_occ=17 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=15 | accepted=4000 received=4000 | max_occ=18 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=16 | accepted=4000 received=4000 | max_occ=19 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=17 | accepted=4000 received=4000 | max_occ=20 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=18 | accepted=4000 received=4000 | max_occ=21 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=19 | accepted=4000 received=4000 | max_occ=22 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=20 | accepted=4000 received=4000 | max_occ=23 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=21 | accepted=4000 received=4000 | max_occ=24 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=22 | accepted=4000 received=4000 | max_occ=25 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=23 | accepted=4000 received=4000 | max_occ=26 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=24 | accepted=4000 received=4000 | max_occ=27 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=25 | accepted=4000 received=4000 | max_occ=28 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=26 | accepted=4000 received=4000 | max_occ=29 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=27 | accepted=4000 received=4000 | max_occ=30 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=28 | accepted=4000 received=4000 | max_occ=31 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=29 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=30 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=662 | sink_bubbles=0 | cycles=8127
+E05 | L=2 TH=32 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4060 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=4 | accepted=4000 received=4000 | max_occ=9 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=5 | accepted=4000 received=4000 | max_occ=10 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=6 | accepted=4000 received=4000 | max_occ=11 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=7 | accepted=4000 received=4000 | max_occ=12 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=8 | accepted=4000 received=4000 | max_occ=13 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=9 | accepted=4000 received=4000 | max_occ=14 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=10 | accepted=4000 received=4000 | max_occ=15 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=11 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=12 | accepted=4000 received=4000 | max_occ=17 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=13 | accepted=4000 received=4000 | max_occ=18 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=14 | accepted=4000 received=4000 | max_occ=19 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=15 | accepted=4000 received=4000 | max_occ=20 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=16 | accepted=4000 received=4000 | max_occ=21 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=17 | accepted=4000 received=4000 | max_occ=22 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=18 | accepted=4000 received=4000 | max_occ=23 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=19 | accepted=4000 received=4000 | max_occ=24 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=20 | accepted=4000 received=4000 | max_occ=25 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=21 | accepted=4000 received=4000 | max_occ=26 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=22 | accepted=4000 received=4000 | max_occ=27 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=23 | accepted=4000 received=4000 | max_occ=28 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=24 | accepted=4000 received=4000 | max_occ=29 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=25 | accepted=4000 received=4000 | max_occ=30 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=26 | accepted=4000 received=4000 | max_occ=31 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=27 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=28 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=29 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=30 | accepted=4000 received=4000 | max_occ=32 | source_stalls=456 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=888 | sink_bubbles=0 | cycles=8127
+E05 | L=4 TH=32 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4058 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=6 | accepted=4000 received=4000 | max_occ=15 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=7 | accepted=4000 received=4000 | max_occ=16 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=8 | accepted=4000 received=4000 | max_occ=17 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=9 | accepted=4000 received=4000 | max_occ=18 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=10 | accepted=4000 received=4000 | max_occ=19 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=11 | accepted=4000 received=4000 | max_occ=20 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=12 | accepted=4000 received=4000 | max_occ=21 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=13 | accepted=4000 received=4000 | max_occ=22 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=14 | accepted=4000 received=4000 | max_occ=23 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=15 | accepted=4000 received=4000 | max_occ=24 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=16 | accepted=4000 received=4000 | max_occ=25 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=17 | accepted=4000 received=4000 | max_occ=26 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=18 | accepted=4000 received=4000 | max_occ=27 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=19 | accepted=4000 received=4000 | max_occ=28 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=20 | accepted=4000 received=4000 | max_occ=29 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=21 | accepted=4000 received=4000 | max_occ=30 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=22 | accepted=4000 received=4000 | max_occ=31 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=23 | accepted=4000 received=4000 | max_occ=32 | source_stalls=0 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=24 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=25 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=26 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=27 | accepted=4000 received=4000 | max_occ=32 | source_stalls=96 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=28 | accepted=4000 received=4000 | max_occ=32 | source_stalls=304 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=29 | accepted=4000 received=4000 | max_occ=32 | source_stalls=536 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=30 | accepted=4000 received=4000 | max_occ=32 | source_stalls=795 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=31 | accepted=4000 received=4000 | max_occ=32 | source_stalls=1087 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=32 | accepted=4000 received=4000 | max_occ=32 | source_stalls=4054 | sink_bubbles=0 | cycles=8127
+E05 | L=8 TH=5 | accepted=4000 received=4000 | max_occ=14 | source_stalls=0 | sink_bubbles=235 | cycles=8597
+E05 | L=4 TH=3 | accepted=4000 received=4000 | max_occ=8 | source_stalls=0 | sink_bubbles=444 | cycles=9015
+E05 | L=8 TH=4 | accepted=4000 received=4000 | max_occ=13 | source_stalls=0 | sink_bubbles=532 | cycles=9191
+E05 | L=2 TH=2 | accepted=4000 received=4000 | max_occ=5 | source_stalls=0 | sink_bubbles=799 | cycles=9725
+E05 | L=8 TH=3 | accepted=4000 received=4000 | max_occ=12 | source_stalls=0 | sink_bubbles=921 | cycles=9969
+E05 | L=4 TH=2 | accepted=4000 received=4000 | max_occ=7 | source_stalls=0 | sink_bubbles=1142 | cycles=10411
+E05 | L=8 TH=2 | accepted=4000 received=4000 | max_occ=11 | source_stalls=0 | sink_bubbles=1452 | cycles=11031
+E05 | L=8 TH=1 | accepted=4000 received=4000 | max_occ=10 | source_stalls=0 | sink_bubbles=1995 | cycles=12117
+E05 | L=2 TH=1 | accepted=4000 received=4000 | max_occ=4 | source_stalls=0 | sink_bubbles=1998 | cycles=12123
+E05 | L=4 TH=1 | accepted=4000 received=4000 | max_occ=6 | source_stalls=0 | sink_bubbles=1998 | cycles=12123
+E05 | L=0 TH=1 | accepted=4000 received=4000 | max_occ=2 | source_stalls=0 | sink_bubbles=1999 | cycles=12125
+================================================
+E06 SD=2 COMPLETE
+================================================
+testbench.sv:256: $finish called at 121305000 (1ps)
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?

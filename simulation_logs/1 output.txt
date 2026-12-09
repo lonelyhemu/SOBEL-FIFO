@@ -1,0 +1,8 @@
+[2026-11-29 07:37:17 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile dump.vcd opened for output.
+Image 64x48: input beats = 3072, expected output pixels = 2852
+case 0 | sink 1/1 | FIFO 16 | out px 2852 | mismatches 0 | first-out 134 cyc | frame 3074 cyc | 1.000 cyc/in-px | max FIFO occ 2 | tlast ok
+case 2 | sink 1/2 | FIFO  2 | out px 2852 | mismatches 0 | first-out 134 cyc | frame 5836 cyc | 1.899 cyc/in-px | max FIFO occ 2 | tlast ok
+case 1 | sink 1/2 | FIFO 16 | out px 2852 | mismatches 0 | first-out 134 cyc | frame 5836 cyc | 1.899 cyc/in-px | max FIFO occ 16 | tlast ok
+testbench.sv:76: $finish called at 58485000 (1ps)
+Done

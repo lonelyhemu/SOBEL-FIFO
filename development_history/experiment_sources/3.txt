@@ -1,0 +1,187 @@
+
+`timescale 1ns/1ps
+
+// ============================================================
+// E03: Generalized FIFO-depth vs feedback-latency experiment
+// 3 FIFO depths x 4 feedback latencies x 3 thresholds = 36
+// ============================================================
+
+module xoff_link #(
+    parameter integer D  = 32,
+    parameter integer TH = 24,
+    parameter integer L  = 4,
+    parameter integer N  = 4000,
+    parameter integer SN = 1,
+    parameter integer SD = 2
+)(
+    input wire clk,
+    input wire rst_n,
+    output reg done,
+    output reg [31:0] drops,
+    output reg [31:0] maxocc,
+    output reg [31:0] cycles,
+    output reg [31:0] starved
+);
+
+    reg [31:0] count, sent, cyc;
+    reg [63:0] hist;
+
+    wire af;
+    wire pause;
+
+    assign af = (count >= TH);
+
+    // Separate zero-delay and delayed-feedback cases.
+    generate
+        if (L == 0) begin : gen_zero_latency
+            assign pause = af;
+        end
+        else begin : gen_delayed_latency
+            assign pause = hist[L-1];
+        end
+    endgenerate
+
+    wire push = (sent < N) && !pause;
+    wire sink_en = (cyc >= 4*D) && ((cyc % SD) < SN);
+    wire pop = (count > 0) && sink_en;
+    wire full = (count >= D);
+
+    wire [31:0] count_n =
+        count + ((push && !full) ? 1 : 0) - (pop ? 1 : 0);
+
+    always @(posedge clk) begin
+        if (!rst_n) begin
+            count <= 0;
+            sent <= 0;
+            cyc <= 0;
+            hist <= 0;
+            done <= 0;
+            drops <= 0;
+            maxocc <= 0;
+            cycles <= 0;
+            starved <= 0;
+        end
+        else if (!done) begin
+            cyc <= cyc + 1;
+            hist <= {hist[62:0], af};
+
+            if (push) begin
+                sent <= sent + 1;
+                if (full)
+                    drops <= drops + 1;
+            end
+
+            count <= count_n;
+
+            if (count_n > maxocc)
+                maxocc <= count_n;
+
+            if (sink_en && count == 0 && sent < N)
+                starved <= starved + 1;
+
+            if (sent == N && count == 0) begin
+                done <= 1;
+                cycles <= cyc;
+            end
+        end
+    end
+
+endmodule
+
+
+module tb_xoff;
+
+    reg clk = 0;
+    reg rst_n = 0;
+
+    localparam integer N = 4000;
+
+    always #5 clk = ~clk;
+
+    // 3 depths x 4 latencies x 3 thresholds = 36 cases.
+    wire [35:0] dn;
+
+    genvar di, li, ti;
+
+    generate
+
+        for (di = 0; di < 3; di = di + 1) begin : depth_loop
+
+            for (li = 0; li < 4; li = li + 1) begin : latency_loop
+
+                for (ti = 0; ti < 3; ti = ti + 1) begin : threshold_loop
+
+                    localparam integer DD =
+                        (di == 0) ? 16 :
+                        (di == 1) ? 32 : 64;
+
+                    localparam integer LL =
+                        (li == 0) ? 0 :
+                        (li == 1) ? 2 :
+                        (li == 2) ? 4 : 8;
+
+                    localparam integer TT = DD - LL - 1 + ti;
+
+                    localparam integer IDX =
+                        (di * 12) + (li * 3) + ti;
+
+                    wire dn_i;
+                    wire [31:0] dr, mo, cy, st;
+
+                    xoff_link #(
+                        .D(DD),
+                        .TH(TT),
+                        .L(LL),
+                        .N(N),
+                        .SN(1),
+                        .SD(2)
+                    ) u (
+                        clk, rst_n,
+                        dn_i, dr, mo, cy, st
+                    );
+
+                    assign dn[IDX] = dn_i;
+
+                    reg printed = 0;
+
+                    always @(posedge clk) begin
+                        if (dn_i && !printed) begin
+                            printed <= 1;
+
+                            $display(
+                                "E03 | D=%0d L=%0d TH=%0d | drops=%0d | max_occ=%0d | bubbles=%0d | cycles=%0d",
+                                DD, LL, TT, dr, mo, st, cy
+                            );
+                        end
+                    end
+
+                end
+            end
+        end
+
+    endgenerate
+
+    initial begin
+
+        $display("================================================");
+        $display("E03: GENERALIZED XOFF EXPERIMENT");
+        $display("Input beats = %0d | Sink rate = 1/2", N);
+        $display("FIFO depths = 16, 32, 64");
+        $display("Feedback latency = 0, 2, 4, 8");
+        $display("Thresholds = D-L-1, D-L, D-L+1");
+        $display("Total configurations = 36");
+        $display("================================================");
+
+        #52 rst_n = 1;
+
+        wait (&dn);
+
+        $display("================================================");
+        $display("E03 COMPLETE: ALL 36 CONFIGURATIONS FINISHED");
+        $display("================================================");
+
+        #50 $finish;
+
+    end
+
+endmodule

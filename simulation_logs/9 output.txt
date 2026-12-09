@@ -1,0 +1,28 @@
+[2026-11-28 11:25:49 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+==============================================
+E09 IMAGE-PATTERN ROBUSTNESS TEST
+Image: 64x48
+Expected output pixels: 2852
+Patterns: 6
+FIFO depths: 16 and 2
+Total configurations: 12
+==============================================
+E09 case 10 | pattern 5 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E09 case 8 | pattern 4 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E09 case 6 | pattern 3 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E09 case 4 | pattern 2 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E09 case 2 | pattern 1 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E09 case 0 | pattern 0 | FIFO 16 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+==============================================
+E09 ALL TWELVE CONFIGURATIONS COMPLETED
+==============================================
+E09 case 11 | pattern 5 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E09 case 9 | pattern 4 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E09 case 7 | pattern 3 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E09 case 5 | pattern 2 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E09 case 3 | pattern 1 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E09 case 1 | pattern 0 | FIFO 2 | output 2852/2852 | mismatches 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+testbench.sv:244: $finish called at 45145000 (1ps)
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?
+Done

@@ -1,0 +1,24 @@
+[2026-11-28 10:35:43 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile dump.vcd opened for output.
+==============================================
+E07 INTEGRATED BACK-PRESSURE STRESS TEST
+Image: 64x48
+Expected output pixels: 2852
+Configurations: 4 stall modes x 2 FIFO depths
+==============================================
+E07 case 2 | mode 1 | FIFO 16 | output 2852 | errors 0 | first-out 238 cyc | frame 4289 cyc | max FIFO 16 | TLAST OK
+E07 case 3 | mode 1 | FIFO 2 | output 2852 | errors 0 | first-out 238 cyc | frame 4379 cyc | max FIFO 2 | TLAST OK
+E07 case 4 | mode 2 | FIFO 16 | output 2852 | errors 0 | first-out 137 cyc | frame 4432 cyc | max FIFO 16 | TLAST OK
+E07 case 5 | mode 2 | FIFO 2 | output 2852 | errors 0 | first-out 137 cyc | frame 4502 cyc | max FIFO 2 | TLAST OK
+E07 case 6 | mode 3 | FIFO 16 | output 2852 | errors 0 | first-out 178 cyc | frame 4849 cyc | max FIFO 16 | TLAST OK
+E07 case 7 | mode 3 | FIFO 2 | output 2852 | errors 0 | first-out 178 cyc | frame 5057 cyc | max FIFO 2 | TLAST OK
+==============================================
+E07 ALL EIGHT CONFIGURATIONS COMPLETED
+==============================================
+E07 case 0 | mode 0 | FIFO 16 | output 2852 | errors 0 | first-out 134 cyc | frame 5833 cyc | max FIFO 16 | TLAST OK
+E07 case 1 | mode 0 | FIFO 2 | output 2852 | errors 0 | first-out 134 cyc | frame 5833 cyc | max FIFO 2 | TLAST OK
+testbench.sv:231: $finish called at 58455000 (1ps)
+Finding VCD file...
+./dump.vcd
+[2026-11-28 10:35:46 UTC] Opening EPWave...
+Done

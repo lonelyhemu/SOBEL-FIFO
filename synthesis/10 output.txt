@@ -1,0 +1,154 @@
+
+10. Printing statistics.
+
+=== $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3 ===
+
+   Number of wires:                569
+   Number of wire bits:           2808
+   Number of public wires:         160
+   Number of public wire bits:    1241
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                561
+     $add_11                         8
+     $add_12                         1
+     $add_32                         2
+     $and_1                        233
+     $dffe_8                       128
+     $eq_16                          2
+     $ge_32                          2
+     $gt_11                          2
+     $gt_12                          1
+     $logic_and_1                    2
+     $logic_or_1                     2
+     $mux_1                          4
+     $mux_11                         2
+     $mux_16                         4
+     $mux_32                         1
+     $mux_8                        131
+     $not_1                         17
+     $or_1                           1
+     $reduce_and_2                   1
+     $reduce_bool_2                  1
+     $sdff_16                        1
+     $sdffe_1                        2
+     $sdffe_16                       2
+     $sdffe_8                        7
+     $sub_11                         4
+
+=== $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000 ===
+
+   Number of wires:                212
+   Number of wire bits:            994
+   Number of public wires:          35
+   Number of public wire bits:     332
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                205
+     $add_32                         3
+     $and_1                        115
+     $dffe_9                        16
+     $eq_32                          3
+     $gt_32                          1
+     $logic_not_32                   1
+     $mux_1                          2
+     $mux_32                         7
+     $mux_9                         17
+     $not_1                         34
+     $sdff_32                        2
+     $sdffe_32                       3
+     $sub_32                         1
+
+=== axis_slave ===
+
+   Number of wires:                 20
+   Number of wire bits:             38
+   Number of public wires:          11
+   Number of public wire bits:      27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $eq_2                           1
+     $logic_and_1                    3
+     $logic_not_1                    1
+     $logic_not_2                    1
+     $mux_2                          2
+     $mux_8                          1
+     $ne_2                           2
+     $pmux_2                         1
+     $reduce_and_2                   1
+     $sdffe_2                        1
+
+=== top ===
+
+   Number of wires:                 20
+   Number of wire bits:            110
+   Number of public wires:          20
+   Number of public wire bits:     110
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $and_1                          1
+     $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3      1
+     $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000      1
+     axis_slave                      1
+
+=== design hierarchy ===
+
+   top                               1
+     $paramod$7ecda0260af482ce356076aaaa27404acf7e5ebc\sobel3x3      1
+     $paramod\axis_fifo\DEPTH=s32'00000000000000000000000000010000      1
+     axis_slave                      1
+
+   Number of wires:                821
+   Number of wire bits:           3950
+   Number of public wires:         226
+   Number of public wire bits:    1710
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                781
+     $add_11                         8
+     $add_12                         1
+     $add_32                         5
+     $and_1                        349
+     $dffe_8                       128
+     $dffe_9                        16
+     $eq_16                          2
+     $eq_2                           1
+     $eq_32                          3
+     $ge_32                          2
+     $gt_11                          2
+     $gt_12                          1
+     $gt_32                          1
+     $logic_and_1                    5
+     $logic_not_1                    1
+     $logic_not_2                    1
+     $logic_not_32                   1
+     $logic_or_1                     2
+     $mux_1                          6
+     $mux_11                         2
+     $mux_16                         4
+     $mux_2                          2
+     $mux_32                         8
+     $mux_8                        132
+     $mux_9                         17
+     $ne_2                           2
+     $not_1                         51
+     $or_1                           1
+     $pmux_2                         1
+     $reduce_and_2                   2
+     $reduce_bool_2                  1
+     $sdff_16                        1
+     $sdff_32                        2
+     $sdffe_1                        2
+     $sdffe_16                       2
+     $sdffe_2                        1
+     $sdffe_32                       3
+     $sdffe_8                        7
+     $sub_11                         4
+     $sub_32                         1
